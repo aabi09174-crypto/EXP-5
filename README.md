@@ -61,13 +61,12 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
-
+<img width="708" height="305" alt="Screenshot 2026-11-21 215414" src="https://github.com/user-attachments/assets/6eb0cb6b-c94e-4932-89f2-45a5a44460dd" />
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="657" height="292" alt="Screenshot 2026-11-21 215448" src="https://github.com/user-attachments/assets/c0f9e014-8400-430d-9d59-710769737bc0" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -77,14 +76,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="995" height="812" alt="Screenshot 2026-11-14 103706" src="https://github.com/user-attachments/assets/f96ac913-7c1c-4dfb-b7c5-b54ff57be0a5" />
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
-
+<img width="945" height="637" alt="Screenshot 2026-11-14 104122" src="https://github.com/user-attachments/assets/8c46b30e-48ff-4765-b198-7b18d20ed69c" />
 **Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
@@ -126,14 +124,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 ## MODEL GRAPH
 
 ### A. Line regulation (Vin vs Vo)
-
-*[ Paste / draw the line regulation graph here ]*
+<img width="722" height="397" alt="Screenshot 2026-11-21 220129" src="https://github.com/user-attachments/assets/56cae468-0224-4118-b53a-ee7ef3c5719e" />
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+<img width="726" height="353" alt="Screenshot 2026-11-21 220259" src="https://github.com/user-attachments/assets/8e040885-b11a-4c34-8576-94ec2cce3176" />
 
 **Figure 6:** Load regulation characteristics
 
